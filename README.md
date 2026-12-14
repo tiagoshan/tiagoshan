@@ -26,9 +26,13 @@ Me interesa el desarrollo de software, el análisis de datos y la automatizació
 
 | Proyecto | Tecnología | Descripción |
 |---|---|---|
-| [Analizador de objetos de tránsito con IA](https://github.com/tiagoshan/Analizador-de-objetos-de-transito-con-IA) | HTML | Analizador de objetos de tránsito con inteligencia artificial. |
-| [Generador y Clasificador Rítmico (AFD)](https://github.com/tiagoshan/Generador-y-Clasificador-Ritmico-AFD-) | Python | Generador y clasificador de ritmos usando autómatas finitos deterministas. |
-| [OptiCaos](https://github.com/tiagoshan/OptiCaos) | Python | Proyecto en Python. |
+| [fotoaPDF](https://github.com/tiagoshan/foto-a-pdf) | Python · OpenCV | Escáner de documentos de escritorio: recorta fotos de hojas, corrige la perspectiva y exporta a PDF o SVG. |
+| [MoneyGol](https://github.com/tiagoshan/moneygol) | Python · Flask · scikit-learn | Valoración de jugadores de fútbol con machine learning: valor de mercado, proyección financiera y jugadores similares (KNN). |
+| [OptiCaos](https://github.com/tiagoshan/OptiCaos) | Python · FastAPI | Simulador de logística urbana con tráfico (Markov), pedidos (Poisson) y rutas optimizadas con colonia de hormigas. |
+| [Analizador de objetos de tránsito con IA](https://github.com/tiagoshan/Analizador-de-objetos-de-transito-con-IA) | Python · TensorFlow · Flask | Clasificador web de objetos de tránsito con una red neuronal convolucional. |
+| [Generador y Clasificador Rítmico](https://github.com/tiagoshan/Generador-y-Clasificador-Ritmico-AFD-) | Python · Django | Generación y clasificación de ritmos con máquinas de Mealy y autómatas finitos. |
+| [Control Remoto](https://github.com/tiagoshan/control-remoto) | Java · Sockets · Swing | Sistema cliente-servidor para ver pantallas y enviar comandos, con patrones de diseño. |
+
 
 ## Formación y certificaciones
 
