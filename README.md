@@ -26,6 +26,7 @@ Me interesa el desarrollo de software, el análisis de datos y la automatizació
 
 | Proyecto | Tecnología | Descripción |
 |---|---|---|
+| [CajaClara](https://github.com/tiagoshan/cajaclara) | Java · Spring Boot · PostgreSQL · Docker | Punto de venta con turnos de caja, fiado, inventario y compras, roles, auditoría, API REST y pruebas automáticas. |
 | [ColStats Meta](https://github.com/tiagoshan/colstats-meta) | Python · Flask · PostgreSQL · Airflow · Docker | Pipeline de datos abiertos y dashboard con indicadores de los 29 municipios del Meta. |
 | [fotoaPDF](https://github.com/tiagoshan/foto-a-pdf) | Python · OpenCV | Escáner de documentos de escritorio: recorta fotos de hojas, corrige la perspectiva y exporta a PDF o SVG. |
 | [MoneyGol](https://github.com/tiagoshan/moneygol) | Python · Flask · scikit-learn | Valoración de jugadores de fútbol con machine learning: valor de mercado, proyección financiera y jugadores similares (KNN). |
